@@ -1,0 +1,6 @@
+{
+  "name": "The Wedding Prints",
+  "description": "Comprehensive premium platform for customized paper suites, 3D experiential dancefloors, custom wallpaper visualizers, and consultation quotes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
